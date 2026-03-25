@@ -10,14 +10,6 @@ SECRET_KEY = os.getenv("JWT_SECRET_KEY")
 ALGORITHM = os.getenv("ALGORITHM")
 EXP = 30
 
-print("SECRET_KEY:", SECRET_KEY)
-print("ALGORITHM:", ALGORITHM)
-
-import os
-
-print(f"Caminho atual: {os.getcwd()}")
-print(f"Arquivos na pasta: {os.listdir('.')}")
-
 
 def create_access_token(data: dict):
     sub = str(data["sub"])

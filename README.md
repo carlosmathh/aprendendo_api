@@ -33,16 +33,21 @@ A ideia principal foi aprender na prática como estruturar uma API moderna e ent
 
 ##  Estrutura do projeto
 
-app/
-│
-├── routes/ # Endpoints da API
-├── services/ # Regras de negócio
-├── schemas/ # Validação com Pydantic
-├── dependencies/ # Autenticação (get_current_user)
-├── core/ # Configurações (JWT, segurança)
-├── db/ # Simulação de banco (fake_db)
-│
-└── main.py # Inicialização da aplicação
+    app/
+
+    ├── 📁 core/          # Configurações globais (JWT, Env Vars, Segurança)
+
+    ├── 📁 db/            # Conexão e persistência (Fake DB / Migrations)
+
+    ├── 📁 dependencies/  # Injeção de dependências (Auth, Permissions)
+
+    ├── 📁 routes/        # Camada de entrada (HTTP / Controllers)
+
+    ├── 📁 schemas/       # Contratos de dados e validação (Pydantic Models)
+
+    ├── 📁 services/      # Core Business Logic (Regras de negócio)
+
+    └── 📄 main.py        # Ponto de entrada e tratamento global de exceções
 
 
 ---
